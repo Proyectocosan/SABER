@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.A.B.E.R - Bienestar Integral</title>
+    
+    <!-- LIBRERÍAS EXTERNAS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- ESTILOS PERSONALIZADOS -->
+    <link rel="stylesheet" href="css/estilos.css">
+    
+    <!-- FAVICON - Logo de la Policía -->
+    <link rel="icon" type="image/png" sizes="64x64" href="img/logo-policia.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/logo-policia.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/logo-policia.png">
+</head>
+<body class="light-mode">
+    
+    <!-- ==========================================
+         MENÚ LATERAL (SIDEBAR)
+         - Se muestra fijo en desktop (>992px)
+         - Se oculta y desliza en móvil (≤992px)
+         - Incluye navegación y modo oscuro
+    ========================================== -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-section">
+                <img src="img/logo-policia.png" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <h3>S.A.B.E.R</h3>
+                    <p>Bienestar Integral</p>
+                </div>
+            </div>
+            <!-- Botón para cerrar en móvil -->
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="sidebar-menu">
+            <a href="#inicio" class="menu-item active">
+                <i class="fas fa-home"></i>
+                <span>Inicio</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#estrategias" class="menu-item">
+                <i class="fas fa-layer-group"></i>
+                <span>Estrategias</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#actividades" class="menu-item">
+                <i class="fas fa-running"></i>
+                <span>Actividades</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#reconocimientos" class="menu-item">
+                <i class="fas fa-award"></i>
+                <span>Reconocimientos</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#nosotros" class="menu-item">
+                <i class="fas fa-users"></i>
+                <span>Nosotros</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#equipo" class="menu-item">
+                <i class="fas fa-user-friends"></i>
+                <span>Nuestro Equipo</span>
+                <div class="item-indicator"></div>
+            </a>
+            <a href="#buzon" class="menu-item">
+                <i class="fas fa-envelope"></i>
+                <span>Buzón</span>
+                <div class="item-indicator"></div>
+            </a>
+        </nav>
+
+        <!-- BOTÓN MODO OSCURO (Desktop) -->
+        <div class="sidebar-footer">
+            <button class="theme-btn" id="themeToggle">
+                <i class="fas fa-moon"></i>
+                <span>Modo Oscuro</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- OVERLAY - Fondo oscuro cuando el menú está abierto en móvil -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ==========================================
+         CONTENIDO PRINCIPAL
+         Todas las secciones del sitio
+    ========================================== -->
+    <div class="main-wrapper">
+        
+        <!-- ==========================================
+             BARRA SUPERIOR (TOPBAR)
+             - Solo visible en móvil (≤992px)
+             - Contiene botón hamburguesa y modo oscuro
+        ========================================== -->
+        <div class="topbar">
+            <!-- Botón hamburguesa para abrir menú en móvil -->
+            <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="topbar-title">Estación Antonio Nariño</div>
+            <!-- Botón modo oscuro para móvil -->
+            <button class="theme-btn-mobile" id="themeBtnMobile">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+        <!-- ==========================================
+             SECCIÓN HERO / INICIO
+             - Presenta la estrategia S.A.B.E.R
+             - Incluye meta del 95%
+             - 4 cards flotantes con imágenes
+        ========================================== -->
+        <section id="inicio" class="hero-v2">
+            <div class="hero-bg-animation"></div>
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- CONTENIDO IZQUIERDO -->
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="hero-badge-v2">
+                            <i class="fas fa-shield-alt"></i>
+                            Policía Nacional de Colombia
+                        </div>
+                        <h1 class="hero-title-v2">
+                            <span class="title-small">Estrategia</span>
+                            <span class="title-big">S.A.B.E.R</span>
+                        </h1>
+                        <p class="hero-subtitle-v2">
+                            <span>Salud</span> • <span>Autocontrol</span> • <span>Bienestar</span> • 
+                            <span>Empatía</span> • <span>Renovación</span>
+                        </p>
+                        
+                        <!-- META DEL 95% -->
+                        <div class="hero-meta-v2">
+                            <div class="meta-item">
+                                <div class="meta-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="meta-info">
+                                    <h3>95%</h3>
+                                    <p>Con esta nueva estrategia queremos lograr mayor efectividad en el bienestar integral de los policías de la estación Antonio Nariño.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FRASE INSPIRACIONAL -->
+                        <div class="hero-quote-v2">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"La salud y el autocontrol fortalecen el bienestar policial; la empatía humaniza el servicio y la renovación reafirma el compromiso institucional, conforme al reglamento de bienestar laboral"</p>
+                        </div>
+
+                        <!-- BOTONES DE ACCIÓN -->
+                        <div class="hero-actions">
+                            <a href="#estrategias" class="hero-btn-primary">
+                                <span>Explorar Estrategias</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#buzon" class="hero-btn-secondary">
+                                <span>Buzón de Escucha</span>
+                                <i class="fas fa-envelope"></i>
+                            </a>
+
+                            <!-- NUEVO BOTÓN -->
+                            <button class="hero-btn-bienestar" id="openBienestarBtn">
+                                <span>Bienestar Laboral</span>
+                                <i class="fas fa-briefcase-medical"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- CARDS FLOTANTES CON IMÁGENES (Derecha) -->
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="hero-visual-v2">
+                            <!-- Card 1: Salud Física -->
+                            <div class="visual-card-img vc-1">
+                                <img src="img/img00inicio.jpeg" alt="">
+                            </div>
+                            <!-- Card 2: Salud Mental -->
+                            <div class="visual-card-img vc-2">
+                                <img src="img/img01inicio.jpeg" alt="">
+                            </div>
+                            <!-- Card 3: Bienestar Afectivo -->
+                            <div class="visual-card-img vc-3">
+                                <img src="img/img02inicio.jpeg" alt="">
+                            </div>
+                            <!-- Card 4: Dimensión Espiritual -->
+                            <div class="visual-card-img vc-4">
+                                <img src="img/img03inicio.jpeg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="bienestarModal" class="bienestar-modal">
+            <div class="bienestar-modal-content">
+                <span class="close-bienestar-modal">&times;</span>
+                <div class="bienestar-container">
+                    <h2>Bienestar Laboral para Nuestros Policías</h2>
+                    <div class="bienestar-image-wrapper">
+                        <img src="img/bienestar-laboral.jpeg" alt="Bienestar Laboral - Resolución 1572">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECCIÓN ESTRATEGIAS
+             - 3 estrategias principales
+             - Cards con efecto FLIP (volteo 3D)
+             - Al hacer clic en "Explorar" se voltean
+        ========================================== -->
+        <section id="estrategias" class="section-v2">
+            <div class="container">
+                <div class="section-head-v2" data-aos="fade-up">
+                    <span class="section-label">3 Pilares Fundamentales</span>
+                    <h2 class="section-title">Estrategias S.A.B.E.R</h2>
+                    <p class="section-desc">Trabajamos en 3 estrategias clave para el bienestar de nuestro personal</p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- ESTRATEGIA 1: Actividad Pedagógica -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <!-- FRENTE DE LA CARD -->
+                                <div class="flip-card-front">
+                                    <div class="strategy-icon">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                    </div>
+                                    <h3>Actividad Pedagógica</h3>
+                                    <p>Tu bienestar es muy importante para nosotros por esto queremos que te sientas a gusto antes de tu turno de vigilancia.</p>
+                                    <button class="flip-btn">
+                                        <span>Explorar</span>
+                                        <i class="fas fa-sync-alt"></i>
+                                    </button>
+                                    <div class="card-num">01</div>
+                                </div>
+                                <!-- REVERSO DE LA CARD -->
+                                <div class="flip-card-back">
+                                    <div class="back-icon">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                    </div>
+                                    <h3>Actividad Pedagógica</h3>
+                                    <div class="back-content">
+                                        <p><strong>¿Qué es?</strong> Acciones pedagógicas y formativas que no interfieran con el servicio de policía.</p>
+                                    </div>
+                                    <button class="flip-btn-back">
+                                        <i class="fas fa-arrow-left"></i>
+                                        <span>Volver</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ESTRATEGIA 2: Sentido de Pertenencia -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <div class="strategy-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <h3>Sentido de Pertenencia</h3>
+                                    <p>¿Sabes cuales son los incentivos y beneficios que te ofrece la Policía Nacional?</p>
+                                    <button class="flip-btn">
+                                        <span>Explorar</span>
+                                        <i class="fas fa-sync-alt"></i>
+                                    </button>
+                                    <div class="card-num">02</div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <div class="back-icon">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <h3>Sentido de Pertenencia</h3>
+                                    <div class="back-content">
+                                        <p><strong>¿Qué es?</strong>  El uniformado conozca sobre beneficios, convenios y garantías que proporciona la Policía Nacional.</p>
+                                    </div>
+                                    <button class="flip-btn-back">
+                                        <i class="fas fa-arrow-left"></i>
+                                        <span>Volver</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ESTRATEGIA 3: Participativa -->
+                    <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front">
+                                    <div class="strategy-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h3>Participativa</h3>
+                                    <p>Tu opinión es importante para nosotros.</p>
+                                    <button class="flip-btn">
+                                        <span>Explorar</span>
+                                        <i class="fas fa-sync-alt"></i>
+                                    </button>
+                                    <div class="card-num">03</div>
+                                </div>
+                                <div class="flip-card-back">
+                                    <div class="back-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h3>Participativa</h3>
+                                    <div class="back-content">
+                                        <p><strong>¿Qué es?</strong> interactiva para que los uniformados participen de forma activa con el comandante.</p>
+                                    </div>
+                                    <button class="flip-btn-back">
+                                        <i class="fas fa-arrow-left"></i>
+                                        <span>Volver</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN ACTIVIDADES (EVIDENCIAS)
+             - 3 evidencias con imágenes
+             - Modal con zoom al hacer clic en imagen
+        ========================================== -->
+        <section id="actividades" class="section-v2 section-dark">
+            <div class="container">
+                <div class="section-head-v2" data-aos="fade-up">
+                    <span class="section-label">Nuestras Evidencias</span>
+                    <h2 class="section-title">Actividades S.A.B.E.R</h2>
+                </div>
+
+                <div class="row g-4">
+                    <!-- EVIDENCIA 1: Actividad Pedagógica -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="evidence-card">
+                            <div class="evidence-image">
+                                <img src="img/actividad pedagogica.jpg" alt="Actividad Pedagógica">
+                                <!-- Overlay que aparece al pasar el mouse -->
+                                <div class="evidence-overlay">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>Ver imagen</span>
+                                </div>
+                                <div class="evidence-badge">01</div>
+                            </div>
+                            <div class="evidence-content">
+                                <span class="evidence-tag">Primera Experiencia</span>
+                                <h3>Actividad Pedagógica</h3>
+                                <p>Tu bienestar es muy importante para nosotros por esto queremos que te sientas a gusto antes de tu turno de vigilancia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EVIDENCIA 2: Sentido de Pertenencia -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="evidence-card">
+                            <div class="evidence-image">
+                                <img src="img/sentido de pertenencia.jpg" alt="Sentido de Pertenencia">
+                                <div class="evidence-overlay">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>Ver imagen</span>
+                                </div>
+                                <div class="evidence-badge">02</div>
+                            </div>
+                            <div class="evidence-content">
+                                <span class="evidence-tag">Segunda Experiencia</span>
+                                <h3>Sentido de Pertenencia</h3>
+                                <p>¿Sabes cuales son los incentivos y beneficios que tiene la policia para su familia?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EVIDENCIA 3: Participativa -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="evidence-card">
+                            <div class="evidence-image">
+                                <img src="img/participativa.jpg" alt="Participativa">
+                                <div class="evidence-overlay">
+                                    <i class="fas fa-search-plus"></i>
+                                    <span>Ver imagen</span>
+                                </div>
+                                <div class="evidence-badge">03</div>
+                            </div>
+                            <div class="evidence-content">
+                                <span class="evidence-tag">Tercera Experiencia</span>
+                                <h3>Participativa</h3>
+                                <p>Tu opinión es importante para nosotros.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE ZOOM - Aparece al hacer clic en las imágenes de evidencias -->
+        <div id="imageModal" class="image-modal">
+            <span class="close-modal">&times;</span>
+            <img class="modal-content-img" id="modalImage">
+        </div>
+
+        <!-- ==========================================
+             SECCIÓN RECONOCIMIENTOS - DISEÑO CIRCULAR DINÁMICO
+             - Card circular central con icono de trofeo
+             - 4 imágenes flotantes alrededor
+             - Líneas conectoras animadas
+             - Modal con confeti al abrir POE
+        ========================================== -->
+        <section id="reconocimientos" class="section-v2">
+            <div class="container">
+                <div class="section-head-v2" data-aos="fade-up">
+                    <span class="section-label">Valoramos tu Esfuerzo</span>
+                    <h2 class="section-title">Reconocimientos</h2>
+                </div>
+
+                <!-- CONTENEDOR CIRCULAR CON IMÁGENES ALREDEDOR -->
+                <div class="recognition-hub" data-aos="zoom-in">
+                    
+                    <!-- CARD CIRCULAR CENTRAL -->
+                    <div class="hub-center">
+                        <div class="hub-circle">
+                            <div class="trophy-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3>Excelencia Operativa</h3>
+                            <p>Desempeño sobresaliente en labores de vigilancia y seguridad</p>
+                            <button class="hub-btn" id="openPOEBtn">
+                                <span>Ver detalles</span>
+                                <i class="fas fa-award"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- IMAGEN 1 - ARRIBA -->
+                    <div class="hub-image hub-top" data-aos="fade-down" data-aos-delay="200">
+                        <div class="connector-line line-top"></div>
+                        <img src="img/img01inicio.jpeg" alt="Reconocimiento 1">
+                    </div>
+
+                    <!-- IMAGEN 2 - DERECHA -->
+                    <div class="hub-image hub-right" data-aos="fade-left" data-aos-delay="300">
+                        <div class="connector-line line-right"></div>
+                        <img src="img/img03inicio.jpeg" alt="Reconocimiento 2">
+                    </div>
+
+                    <!-- IMAGEN 3 - ABAJO -->
+                    <div class="hub-image hub-bottom" data-aos="fade-up" data-aos-delay="400">
+                        <div class="connector-line line-bottom"></div>
+                        <img src="img/IMG-RECONOCIMIENTO.jpeg" alt="Reconocimiento 3">
+                    </div>
+
+                    <!-- IMAGEN 4 - IZQUIERDA -->
+                    <div class="hub-image hub-left" data-aos="fade-right" data-aos-delay="500">
+                        <div class="connector-line line-left"></div>
+                        <img src="img/OTRA-IMAGEN.jpeg" alt="Reconocimiento 4">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE POE CON CONFETI -->
+        <div id="poeModal" class="poe-modal">
+            <div class="poe-modal-content">
+                <span class="close-poe-modal">&times;</span>
+                <div class="poe-diploma">
+                    <img id="poeImage" src="img/POE-PRUEBA.png" alt="POE - Plan de Estímulos">
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ==========================================
+             SECCIÓN NOSOTROS
+             - Información de la estación
+             - 3 contadores animados
+             - Los contadores se animan CADA VEZ que pasas por la sección
+        ========================================== -->
+        <section id="nosotros" class="section-v2 section-dark">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <span class="section-label">Quiénes Somos</span>
+                        <h2 class="section-title">Estación Antonio Nariño</h2>
+                        <p class="lead-text">Comprometidos con el bienestar integral de nuestros policías.</p>
+                        <p>La estrategia S.A.B.E.R busca potencializar y dar a conocer acerca del bienestar de los miembros de la estación Antonio Nariño. Trabajamos para crear espacios de autocuidado, esparcimiento y apoyo mutuo.</p>
+                    </div>
+                    
+                    <!-- CONTADORES ANIMADOS -->
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="stats-container-v2">
+                            <!-- Contador 1: Meta Efectividad -->
+                            <div class="stat-box-v2">
+                                <i class="fas fa-bullseye"></i>
+                                <h3 class="count-num" data-target="95">0</h3>
+                                <p>% Meta Efectividad</p>
+                            </div>
+                            <!-- Contador 2: Compromiso -->
+                            <div class="stat-box-v2">
+                                <i class="fas fa-heart"></i>
+                                <h3 class="count-num" data-target="100">0</h3>
+                                <p>% Compromiso</p>
+                            </div>
+                            <!-- Contador 3: Estrategias -->
+                            <div class="stat-box-v2">
+                                <i class="fas fa-layer-group"></i>
+                                <h3 class="count-num" data-target="3">0</h3>
+                                <p>Estrategias</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN NUESTRO EQUIPO
+             - 3 miembros del equipo con fotos
+             - Botón para ver video
+             - Video centrado en responsive
+        ========================================== -->
+        <section id="equipo" class="section-v2">
+            <div class="container">
+                <div class="section-head-v2" data-aos="fade-up">
+                    <span class="section-label">Rostros de S.A.B.E.R</span>
+                    <h2 class="section-title">Nuestro Equipo</h2>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- MIEMBRO 1 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="team-card">
+                            <div class="team-photo">
+                                <img src="img/natalia lopez.jpeg" alt="Natalia Karina López Padilla">
+                            </div>
+                            <div class="team-info">
+                                <h4>Natalia Karina López Padilla</h4>
+                                <p>Alférez</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MIEMBRO 2 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="team-card">
+                            <div class="team-photo">
+                                <img src="img/derly leon.jpeg" alt="Derly Valeria León Gutiérrez">
+                            </div>
+                            <div class="team-info">
+                                <h4>Derly Valeria León Gutiérrez</h4>
+                                <p>Alférez</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MIEMBRO 3 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="team-card">
+                            <div class="team-photo">
+                                <img src="img/jhon santacoloma.jpeg" alt="Jhon Diego Santacoloma Quiñonez">
+                            </div>
+                            <div class="team-info">
+                                <h4>Jhon Diego Santacoloma Quiñonez</h4>
+                                <p>Alférez</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOTÓN PARA ABRIR VIDEO -->
+                <div class="text-center mt-5" data-aos="fade-up">
+                    <button class="video-btn" id="openVideoBtn">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Ver Video de Estrategia S.A.B.E.R</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE VIDEO - Centrado en todos los dispositivos -->
+        <div id="videoModal" class="video-modal">
+            <div class="video-modal-content">
+                <span class="close-video-modal">&times;</span>
+                <div class="video-container">
+                    <video id="teamVideo" controls>
+                        <source src="img/estrategias saber.mp4" type="video/mp4">
+                        Tu navegador no soporta el elemento de video.
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECCIÓN BUZÓN DE ESCUCHA
+             - Formulario de contacto anónimo
+             - Envío mediante EmailJS
+             - Logo de la Policía en lugar del sobre
+        ========================================== -->
+        <section id="buzon" class="section-v2 section-dark">
+            <div class="container">
+                <div class="section-head-v2" data-aos="fade-up">
+                    <span class="section-label">Tu Voz Importa</span>
+                    <h2 class="section-title">Buzón de Escucha</h2>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-8" data-aos="fade-up">
+                        <div class="buzon-wrapper-v2">
+                            <!-- Logo de la Policía (reemplaza al sobre) -->
+                            <div class="buzon-top">
+                                <h3>Comparte tu opinión</h3>
+                                <p>Tu mensaje llegará directamente al comando. Puedes ser anónimo.</p>
+                            </div>
+
+                            <!-- FORMULARIO -->
+                            <form id="buzonFormV2" class="buzon-inputs">
+                                <div class="input-box">
+                                    <label><i class="fas fa-user"></i> Nombre (opcional)</label>
+                                    <input type="text" id="nombreV2" placeholder="Anónimo">
+                                </div>
+
+                                <div class="input-box">
+                                    <label><i class="fas fa-envelope"></i> Correo (opcional)</label>
+                                    <input type="email" id="emailV2" placeholder="correo@ejemplo.com">
+                                </div>
+
+                                <div class="input-box">
+                                    <label><i class="fas fa-tag"></i> Categoría *</label>
+                                    <select id="categoriaV2" required>
+                                        <option value="">Selecciona</option>
+                                        <option value="Sugerencia">💡 Sugerencia</option>
+                                        <option value="Observación">👁️ Observación</option>
+                                        <option value="Aporte">🤝 Aporte</option>
+                                        <option value="Queja">⚠️ Queja</option>
+                                        <option value="Felicitación">⭐ Felicitación</option>
+                                        <option value="Otro">📝 Otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="input-box">
+                                    <label><i class="fas fa-comment-alt"></i> Mensaje *</label>
+                                    <textarea id="mensajeV2" rows="5" required placeholder="Escribe aquí..."></textarea>
+                                </div>
+
+                                <div class="privacy-info">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Si no incluyes nombre ni correo, serás completamente anónimo.</span>
+                                </div>
+
+                                <button type="submit" class="submit-btn-v2">
+                                    <span class="btn-text-v2">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Enviar Mensaje
+                                    </span>
+                                    <span class="btn-loading">
+                                        <i class="fas fa-spinner fa-spin"></i>
+                                    </span>
+                                </button>
+                            </form>
+
+                            <!-- ALERTAS DE ÉXITO/ERROR -->
+                            <div id="alertSuccessV2" class="alert-box success-box" style="display:none;">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h4>¡Mensaje enviado!</h4>
+                                    <p>Tu mensaje ha sido recibido. Gracias.</p>
+                                </div>
+                            </div>
+
+                            <div id="alertErrorV2" class="alert-box error-box" style="display:none;">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <div>
+                                    <h4>Error</h4>
+                                    <p id="errorMsgV2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+ 
+
+    <!-- ==========================================
+         SCRIPTS EXTERNOS
+         - AOS: Animaciones al hacer scroll
+         - EmailJS: Envío de correos
+         - Bootstrap: Framework
+         - Script personalizado
+    ========================================== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Librería de Confeti - IMPORTANTE -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="js/script-v2.js"></script>
+</body>
+</html>
